@@ -1,0 +1,96 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5c400">
+
+  <title>Pix Simulator</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <script src="https://unpkg.com/html5-qrcode"></script>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo">⚡ pagamento pix</div>
+    <span class="tag">MODO pix</span>
+  </header>
+
+  <main>
+
+    <section class="saldo">
+      <p>VALOR DA SIMULAÇÃO</p>
+      <h1 id="valor">R$ 0,00</h1>
+    </section>
+
+    <section class="painel">
+
+      <h2>Pagamento Pix</h2>
+
+      <p class="descricao">
+        Leia um QR Code Pix para identificar os dados.
+      </p>
+
+      <button
+        class="btn-leitura"
+        onclick="lerQRCode()">
+        ▦ LER QR CODE
+      </button>
+
+      <!-- Área de leitura da câmera -->
+      <div
+        id="reader"
+        style="width:100%; margin-bottom:20px;">
+      </div>
+
+      <label>Destinatário</label>
+
+      <input
+        id="destinatario"
+        type="text"
+        placeholder="Aguardando leitura do QR Code"
+        readonly>
+
+      <label>Chave Pix identificada</label>
+
+      <input
+        id="chavePix"
+        type="text"
+        placeholder="Aguardando leitura"
+        readonly>
+
+      <label>Valor (R$) — Editável</label>
+
+      <input
+        id="valorPix"
+        type="number"
+        placeholder="Digite o valor"
+        min="0"
+        step="0.01">
+
+      <button
+        class="btn-pagar"
+        onclick="pagamento Pix()">
+        Fazer ""PAGAMENTO
+      </button>
+
+      <div id="resultado"></div>
+
+    </section>
+
+  </main>
+
+  <footer>
+    banco digital
+    <br>
+    transferência pix
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
